@@ -1,0 +1,6 @@
+{
+  "name": "Tamil Nadu Supply Chain Intelligence",
+  "description": "Regional Demand-Supply Gap Analysis and Intelligent Resource Redistribution System exclusively for Tamil Nadu districts using simulated demonstration data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
